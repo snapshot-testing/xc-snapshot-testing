@@ -188,6 +188,7 @@ extension LayoutConfiguration {
     ///   inset on the trailing edge (84 pt) and the landscape one on the leading edge.
     public static let iPhoneDuo: LayoutConfiguration = .iPhoneDuo(.portrait)
 
+    /// The layout of the folded iPhone Duo in the given orientation.
     public static func iPhoneDuo(_ orientation: DeviceOrientation) -> LayoutConfiguration {
         iPhone(
             size: .screen5_4v2,
@@ -206,6 +207,7 @@ extension LayoutConfiguration {
     ///   so the safe-area insets and size classes are unverified.
     public static let iPhoneDuoUnfolded: LayoutConfiguration = .iPhoneDuoUnfolded(.landscape)
 
+    /// The layout of the unfolded iPhone Duo in the given orientation.
     public static func iPhoneDuoUnfolded(_ orientation: DeviceOrientation) -> LayoutConfiguration {
         iPhone(
             size: .screen7_6,
@@ -220,8 +222,10 @@ extension LayoutConfiguration {
 // MARK: - iPhone 18
 extension LayoutConfiguration {
 
+    /// The iPhone 18 Pro Max in portrait.
     public static let iPhone18ProMax: LayoutConfiguration = .iPhone18ProMax(.portrait)
 
+    /// The iPhone 18 Pro Max in the given orientation.
     public static func iPhone18ProMax(_ orientation: DeviceOrientation) -> LayoutConfiguration {
         iPhone(
             size: .screen6_9,
@@ -233,8 +237,10 @@ extension LayoutConfiguration {
         )
     }
 
+    /// The iPhone 18 Pro in portrait.
     public static let iPhone18Pro: LayoutConfiguration = .iPhone18Pro(.portrait)
 
+    /// The iPhone 18 Pro in the given orientation.
     public static func iPhone18Pro(_ orientation: DeviceOrientation) -> LayoutConfiguration {
         iPhone(
             size: .screen6_3,
@@ -1056,8 +1062,10 @@ extension LayoutConfiguration {
 // MARK: - iPad Pro (M4, M5)
 extension LayoutConfiguration {
 
+    /// The 13-inch iPad Pro in landscape.
     public static let iPadPro13 = iPadPro13(.landscape)
 
+    /// The 13-inch iPad Pro in the given orientation.
     public static func iPadPro13(
         _ orientation: DeviceOrientation
     ) -> LayoutConfiguration {
@@ -1069,8 +1077,10 @@ extension LayoutConfiguration {
         )
     }
 
+    /// The 11-inch iPad Pro in landscape.
     public static let iPadPro11v2 = iPadPro11v2(.landscape)
 
+    /// The 11-inch iPad Pro in the given orientation.
     public static func iPadPro11v2(
         _ orientation: DeviceOrientation
     ) -> LayoutConfiguration {

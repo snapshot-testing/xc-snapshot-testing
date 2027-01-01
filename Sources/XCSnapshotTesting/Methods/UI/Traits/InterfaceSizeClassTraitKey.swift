@@ -83,14 +83,18 @@ extension DeviceDynamicInterfaceSizeClass {
 
     // MARK: - iPhone Duo
 
+    /// The size classes of the folded iPhone Duo.
     public static let iPhoneDuo = withCompactLandscape
 
+    /// The size classes of the unfolded iPhone Duo.
     public static let iPhoneDuoUnfolded = iPadOS
 
     // MARK: - iPhone 18
 
+    /// The size classes of the iPhone 18 Pro Max.
     public static let iPhone18ProMax = withRegularLandscape
 
+    /// The size classes of the iPhone 18 Pro.
     public static let iPhone18Pro = withCompactLandscape
 
     // MARK: - iPhone 17

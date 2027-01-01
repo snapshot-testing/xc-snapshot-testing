@@ -8,6 +8,7 @@ on:
       - 'Sources/**'
       - 'Tests/**'
       - '.swift-format'
+      - '.swiftlint.yml'
       - '.github/workflows/swift-ci.yaml'
   pull_request:
     branches: [main]
@@ -16,6 +17,7 @@ on:
       - 'Sources/**'
       - 'Tests/**'
       - '.swift-format'
+      - '.swiftlint.yml'
       - '.github/workflows/swift-ci.yaml'
 
 # The reusable workflow only reads the repository; it needs no other token scope.
@@ -53,6 +55,10 @@ jobs:
       # Step 2 – Format
       enable-format: true
       format-swift-version: '6.4'
+
+      # Lint and DocC
+      enable-lint: true
+      enable-docc: true
 
       # Step 3 – Breaking Changes
       # Off until `swift package diagnose-api-breaking-changes` works on the xcode-27 image.
