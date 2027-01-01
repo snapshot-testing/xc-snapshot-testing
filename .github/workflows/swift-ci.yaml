@@ -8,6 +8,7 @@ on:
       - 'Sources/**'
       - 'Tests/**'
       - '.swift-format'
+      - '.github/workflows/swift-ci.yaml'
   pull_request:
     branches: [main]
     paths:
@@ -78,6 +79,9 @@ jobs:
         {"destination":"platform=macOS,arch=arm64,name=My Mac","name":"macOS"},
         {"destination":"platform=macOS,arch=arm64,variant=Mac Catalyst,name=My Mac","name":"macOS Catalyst"}]
       apple-coverage-enabled: true
+      # Xcode's compilation cache for the Apple tests. Pull requests only restore it; a push to
+      # main saves it.
+      apple-tests-compilation-cache-enabled: true
 
       # Step 4 – Third Party
       enable-third-party-tests: true
