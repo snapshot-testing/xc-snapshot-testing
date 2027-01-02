@@ -1,13 +1,13 @@
 {
-  "originHash" : "bf93637018c8efdbf7aed598bcbd846f887c0aa146ae07db01748a2a4a2a9cbf",
+  "originHash" : "0e0cc233cdb0f329b06477f11c0df1258ad3c6a166a32f9dae8199ae073c7272",
   "pins" : [
     {
       "identity" : "swift-async-stream",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/o-nnerb/swift-async-stream",
       "state" : {
-        "revision" : "e97828eb629b8aec419791cbfe367d4d7d8ba97d",
-        "version" : "3.0.1"
+        "revision" : "96e3a1506c690932d7be64beb08dcc1033bf350e",
+        "version" : "3.1.0"
       }
     },
     {
